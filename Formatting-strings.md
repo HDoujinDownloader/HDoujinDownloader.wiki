@@ -74,6 +74,8 @@ A value is considered true if it is not null and not "unknown", and is considere
 |`%IF(condition)%`|Evaluates to `condition` value if `condition` value is truthy, empty value otherwise|`%IF(%ARTIST%)%`
 </details>
 
+Note that "if A, A, otherwise B" can be expressed with ["or" tokens](#or-token). For example, `%IF(%ARTIST%,%ARTIST%,%AUTHOR%)%` is equivalent to `%ARTIST||AUTHOR%`.
+
 ## Tips
 
 * Token names are not case sensitive, so `%TITLE%` and `%title%` are both replaced with the same value.
