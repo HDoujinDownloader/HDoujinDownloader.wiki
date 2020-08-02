@@ -7,7 +7,7 @@ HDoujin Downloader offers a lot of freedom when it comes to customizing folder a
 Your folder formatting string, found under `Settings > Save to > General`, defines the folder names used for storing the chapters/images you download. It is set to `%TITLE%` by default, which is replaced with the title of the manga.
 
 <details>
-<summary>List of supported tokens</summary>
+<summary>Show list of supported tokens</summary>
 
 |Token|Description|Example 
 |-|-|-
@@ -63,7 +63,7 @@ Conditional `%IF(...)%` tokens take a value evaluating to true or false and retu
 A value is considered true if it is not null and not "unknown", and is considered false otherwise. The comparison operators `=` (equal) and `!=` (not equal) are supported.
 
 <details>
-<summary>Examples</summary>
+<summary>Show examples</summary>
 
 |Token|Description|Example 
 |-|-|-
