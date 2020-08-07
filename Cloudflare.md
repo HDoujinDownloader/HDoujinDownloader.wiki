@@ -20,9 +20,11 @@ When this happens, you should check your Cloudflare settings under `Tools > Pref
 
 Alternatively, you can try using a VPN or proxy to change your IP address to one that isn't blacklisted. You can find more information about using VPNs with HDoujin Downloader [here](https://doujindownloader.com/faq-what-vpn-do-you-recommend/).
 
-***
+## If all else fails...
 
 If all else fails, you can [generate a log file](https://doujindownloader.com/generating-error-logs/) and email it to me, and I'll see what I can do!
+
+***
 
 <sup>1</sup>Note that this setting is only available if you have a supported web browser installed, which are shown under `Tools > Preferences > External Applications`.
 
