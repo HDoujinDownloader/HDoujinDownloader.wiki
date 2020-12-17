@@ -6,7 +6,7 @@ VPNs and proxies come in both free and paid options, with paid services usually 
 
 You might already be using a VPN in the form of a browser extension or standalone application. If you are using a browser extension, you'll need to install a separate VPN to use with HDoujin Downloader.
 
-Any VPN will work with HDoujin Downloader provided that it proxies traffic coming from all applications on your computer and not just your web browser. Some VPNs are configured by default to only proxy web browser traffic (e.g. [[Psiphon|Configuring Psiphon]]), while others proxy all web traffic by default and do not require additional configuration (e.g. [Hotspot Shield](https://www.hotspotshield.com/) or [CyberGhost](https://www.cyberghostvpn.com/en_US/)).
+Any VPN will work with HDoujin Downloader provided that it proxies traffic coming from all applications on your computer and not just your web browser. Some VPNs are configured to only proxy web browser traffic by default (e.g. [[Psiphon|Configuring Psiphon]]), while others proxy all web traffic by default and do not require additional configuration (e.g. [Hotspot Shield](https://www.hotspotshield.com/) or [CyberGhost](https://www.cyberghostvpn.com/en_US/)).
 
 ## How to use a proxy
 
