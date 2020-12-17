@@ -1,5 +1,3 @@
-# Cloudflare
-
 Some sites use Cloudflare's ["I'm Under Attack Mode" (IUAM)](https://blog.cloudflare.com/tag/iuam/) to protect themselves against DDoS attacks. Unfortunately, this mode can also interfere with HDoujin Downloader, but there are some ways of working around it. 
 
 The challenges are based around JavaScript that is interpreted by the web browser, returning a result to the webpage, which decides whether or not to allow further interaction. HDoujin Downloader has several "solvers" that attempt to generate solutions to the challenges.
