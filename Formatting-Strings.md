@@ -1,5 +1,3 @@
-# Formatting strings
-
 HDoujin Downloader offers a lot of freedom when it comes to customizing folder and file names. This is done through the use of "formatting strings", which are strings made up of tokens that are replaced with values from the manga metadata. For example, the `%TITLE%` token would be replaced with the title of the manga.
 
 ## Folder formatting strings
