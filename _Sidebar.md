@@ -1,5 +1,6 @@
 * [[Home]]
-* Downloading
+* Downloads
     * [[Formatting Strings]]
+* [[VPNs and Proxies]]
 * Common Problems
     * [[Cloudflare]]
