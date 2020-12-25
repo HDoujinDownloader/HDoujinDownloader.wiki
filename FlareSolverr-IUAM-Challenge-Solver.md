@@ -14,7 +14,7 @@ Instructions for downloading and running FlareSolverr can be found on its reposi
 * Run `npm run build` command to compile TypeScript code
 * Run `npm start` command to start FlareSolverr
 
-FlareSolverr will then start a proxy server on port `8191`.
+FlareSolverr will then start a local proxy server on port `8191`.
 
 ## Enabling FlareSolverr in HDoujin Downloader
 
