@@ -1,7 +1,8 @@
 * [[Home]]
 * Downloads
-    * [[Formatting Strings]]
+  * [[Formatting Strings]]
 * [[VPNs and Proxies]]
-    * [[Configuring Psiphon]]
+  * [[Configuring Psiphon]]
 * Common Problems
-    * [[Cloudflare]]
+  * [[Cloudflare]]
+    * [[FlareSolverr IUAM Challenge Solver]]
