@@ -10,7 +10,7 @@ Instructions for downloading and running FlareSolverr can be found on its reposi
 
 * Install [NodeJS](https://nodejs.org/)
 * Clone the FlareSolverr repository and open a shell in that path
-  * You can alternatively the repository as a [ZIP archive](https://github.com/FlareSolverr/FlareSolverr/archive/master.zip)
+  * You can alternatively download the repository as a [ZIP archive](https://github.com/FlareSolverr/FlareSolverr/archive/master.zip)
 * Run `npm run build` command to compile TypeScript code
 * Run `npm start` command to start FlareSolverr
 
