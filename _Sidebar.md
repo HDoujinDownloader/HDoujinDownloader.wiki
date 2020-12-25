@@ -5,4 +5,4 @@
   * [[Configuring Psiphon]]
 * Common Problems
   * [[Cloudflare]]
-    * [[FlareSolverr IUAM Challenge Solver]]
+    * [[FlareSolverr|FlareSolverr IUAM Challenge Solver]]
