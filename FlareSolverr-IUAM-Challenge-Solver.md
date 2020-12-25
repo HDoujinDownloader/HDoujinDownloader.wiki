@@ -9,7 +9,7 @@ The FlareSolverr proxy server must be running on your computer in order for HDou
 Instructions for downloading and running FlareSolverr can be found on its repository page [here](https://github.com/FlareSolverr/FlareSolverr). The basic steps are as follows:
 
 * Install [NodeJS](https://nodejs.org/)
-* Clone the FlareSolverr repository and open a shell in that path
+* Clone the FlareSolverr repository and open a shell in that path (`Command Prompt` on Windows)
   * You can alternatively download the repository as a [ZIP archive](https://github.com/FlareSolverr/FlareSolverr/archive/master.zip)
 * Run `npm run build` command to compile TypeScript code
 * Run `npm start` command to start FlareSolverr
