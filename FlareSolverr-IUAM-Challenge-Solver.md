@@ -1,21 +1,11 @@
-[FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) is a proxy server for bypassing Cloudflare's [IUAM challenges](https://blog.cloudflare.com/tag/iuam/). HDoujin Downloader is able to use FlareSolverr to access websites that have enabled IUAM.
+[FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) is a proxy server for bypassing Cloudflare's [IUAM challenges](https://blog.cloudflare.com/tag/iuam/). HDoujin Downloader is able to use FlareSolverr to access websites that have enabled IUAM. 
 
-## Starting FlareSolverr
+FlareSolverr is not included with HDoujin Downloader by default, but it can be used as a plugin.
 
-The FlareSolverr proxy server must be running on your computer in order for HDoujin Downloader to communicate with it. 
+## Using FlareSolverr with HDoujin Downloader
 
-### Starting FlareSolverr manually
+1. Download FlareSolverr from [here](https://github.com/FlareSolverr/FlareSolverr/releases/download/v1.2.3/flaresolverr-v1.2.3-windows-x64.zip) (or download the latest release from [Releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest)).
+2. Copy the downloaded ZIP archive to the `plugins` folder in your HDoujin Downloader folder (if you don't have a `plugins` folder, just create one).
+3. Open HDoujin Downloader, and select the `FlareSolverr IUAM Challenge Solver` under `Tools > Preferences > Cloudflare`.
 
-Instructions for downloading and running FlareSolverr can be found on its repository page [here](https://github.com/FlareSolverr/FlareSolverr). The basic steps are as follows:
-
-* Install [NodeJS](https://nodejs.org/)
-* Clone the FlareSolverr repository and open a shell in that path (`Command Prompt` on Windows)
-  * You can alternatively download the repository as a [ZIP archive](https://github.com/FlareSolverr/FlareSolverr/archive/master.zip)
-* Run `npm run build` command to compile TypeScript code
-* Run `npm start` command to start FlareSolverr
-
-FlareSolverr will then start a local proxy server on port `8191`.
-
-## Enabling FlareSolverr in HDoujin Downloader
-
-Once FlareSolverr is running on your computer, you can enable it in HDoujin Downloader under `Tools > Preferences > Cloudflare` (select the `FlareSolverr IUAM Challenge Solver` solver).
+That's it! HDoujin Downloader will start the FlareSolverr proxy server on port `8191` when it is needed.
