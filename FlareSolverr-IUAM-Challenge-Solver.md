@@ -6,6 +6,6 @@ FlareSolverr is not included with HDoujin Downloader by default, but it can be u
 
 1. Download FlareSolverr from [here](https://github.com/FlareSolverr/FlareSolverr/releases/download/v1.2.3/flaresolverr-v1.2.3-windows-x64.zip) (or download the latest release from [Releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest)).
 2. Copy the downloaded ZIP archive to the `plugins` folder in your HDoujin Downloader folder (if you don't have a `plugins` folder, just create one).
-3. Open HDoujin Downloader and select the `FlareSolverr IUAM Challenge Solver` under `Tools > Preferences > Cloudflare`. If HDoujin Downloader was already open when you copied the ZIP archive to the `plugin` folder, you'll need to restart the program before it takes effect.
+3. Open HDoujin Downloader and select the `FlareSolverr IUAM Challenge Solver` under `Tools > Preferences > Network > Cloudflare solvers`. If HDoujin Downloader was already open when you copied the ZIP archive to the `plugin` folder, you'll need to restart the program before it takes effect.
 
 That's it! HDoujin Downloader will start the FlareSolverr proxy server on port `8191` when it is needed.
