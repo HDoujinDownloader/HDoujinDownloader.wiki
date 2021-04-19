@@ -14,4 +14,4 @@ You can follow the instructions [here](https://doujindownloader.com/module-repos
 
 ***
 
-If the issue persists, it's likely that the support module is outdated. Generate a log file for one of the affected URLs by following the instructions [here](https://doujindownloader.com/generating-error-logs/), and I'll check it out!
+If the issue persists, it's likely that the support module in question is outdated. Generate a log file for one of the affected URLs by following the instructions [here](https://doujindownloader.com/generating-error-logs/), and I'll check it out!
