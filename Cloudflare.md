@@ -1,6 +1,6 @@
-Some sites use Cloudflare's ["I'm Under Attack Mode" (IUAM)](https://blog.cloudflare.com/tag/iuam/) to protect themselves against DDoS attacks. Unfortunately, this mode can also interfere with HDoujin Downloader, but there are some ways of working around it. 
+Some websites use Cloudflare's ["I'm Under Attack Mode" (IUAM)](https://blog.cloudflare.com/tag/iuam/) to protect themselves against bots and DDoS attacks. This mode can also interfere with HDoujin Downloader, but there are some workarounds available.
 
-The challenges are based around JavaScript that is interpreted by the web browser, returning a result to the webpage, which decides whether or not to allow further interaction. HDoujin Downloader has several "solvers" that attempt to generate solutions to the challenges.
+Cloudflare issues challenges that are meant to be solved by a web browser in order to prove that it is not a bot. HDoujin Downloader has several solvers that attempt to generate solutions to these challenges, but when it fails to generate a valid solution (and gets flagged as a bot as a result), you may see one of the following error messages.
 
 ## "Your connection to example.com is being blocked by Cloudflare's DDoS protection"
 
@@ -18,7 +18,7 @@ When this happens, you should check your Cloudflare settings under `Tools > Pref
 
 Alternatively, you can try using a VPN or proxy to change your IP address to one that isn't blacklisted. You can find more information about using VPNs with HDoujin Downloader [here](https://doujindownloader.com/faq-what-vpn-do-you-recommend/).
 
-## If all else fails...
+***
 
 If all else fails, you can [generate a log file](https://doujindownloader.com/generating-error-logs/) and email it to me, and I'll see what I can do!
 
