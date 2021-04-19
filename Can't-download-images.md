@@ -8,7 +8,7 @@ If you don't see this folder, download the latest .ZIP archive from the [Release
 
 ## Make sure that you are connected to the Official Lua Repository
 
-The "Official Lua Repository" is an online repository that HDoujin Downloader syncs with to keep its website support modules updated. If you are not connected to the repository, it will not be able to download the latest updates.
+The "Official Lua Repository" is an online repository that HDoujin Downloader synchronizes with to keep its support modules up to date. If you are not connected to the repository, it will not be able to download the latest updates.
 
 You can follow the instructions [here](https://doujindownloader.com/module-repositories/) to ensure that you are connected to the repository.
 
