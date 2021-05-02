@@ -1,4 +1,5 @@
 * [[Home]]
+  * [[Getting Started]]
 * Downloads
   * [[Formatting Strings]]
 * [[VPNs and Proxies]]
