@@ -4,13 +4,13 @@ Cloudflare issues challenges that are meant to be solved by a web browser in ord
 
 At the time of writing, the most reliable solver is the [[FlareSolverr IUAM Challenge Solver]]. Make sure that you have downloaded the FlareSolverr plugin by following the instructions [[here|FlareSolverr IUAM Challenge Solver]], and then select the `FlareSolverr IUAM Challenge Solver` under `Tools > Preferences > Cloudflare solvers`.
 
-## "Your connection to example.com is being blocked by Cloudflare's DDoS protection"
+## Connection blocked by Cloudflare's DDoS protection
 
 If you get an error message along these lines, that means the browser verification challenge was detected, but HDoujin Downloader was unable to solve it. Follow the instructions [[here|FlareSolverr IUAM Challenge Solver]] to make sure the FlareSolverr plugin is available and enabled.
 
 If you continue getting the same error message, you may be encountering a captcha challenge. Select the `Web Driver IUAM Challenge Solver` under `Tools > Preferences > Cloudflare solvers`, and uncheck `Headless`. This will allow you to interact directly with the captcha and solve it manually.
 
-## "Your connection to example.com is being blocked by Cloudflare's spam filter"
+## Connection blocked by Cloudflare's spam filter
 
 If you get an error message that says something along these lines, that means your IP address is blacklisted by Cloudflare. This is not an IP ban, but it means that you will need to solve a captcha in order to access the website.
 
