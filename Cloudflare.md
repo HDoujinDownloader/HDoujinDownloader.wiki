@@ -15,7 +15,7 @@ If you continue getting the same error message, you may be getting a captcha cha
 
 A captcha challenge was detected, which cannot be solved automatically. The presence of this challenge indicates that your IP address may haven been flagged by Cloudflare. This is not an IP ban, you will need to solve a captcha in order to access the website.
 
-Select the "Web Driver IUAM Challenge Solver" under "Tools > Preferences > Cloudflare solvers" and uncheck "Headless". This will allow you to interact directly with the captcha and solve it manually.
+Select the "Web Driver IUAM Challenge Solver" under _**Tools > Preferences > Cloudflare solvers**_ and uncheck "Headless". This will allow you to interact directly with the captcha and solve it manually.
 
 Alternatively, you can try using a VPN or proxy to change your IP address. See [here](https://doujindownloader.com/faq-what-vpn-do-you-recommend/) for more information.
 
