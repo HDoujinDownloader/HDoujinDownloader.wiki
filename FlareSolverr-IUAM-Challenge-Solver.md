@@ -8,7 +8,7 @@ FlareSolverr is not included by default, but it can be used as a plugin with HDo
 |-|
 
 1. Download FlareSolverr from [here](https://github.com/FlareSolverr/FlareSolverr/releases/download/v1.2.9/flaresolverr-v1.2.9-windows-x64.zip), _or_ download the latest release from [FlareSolverr/releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest).
-2. Copy the downloaded ZIP archive to the "plugins"  folder in your HDoujin Downloader folder. If you don't have a "plugins" folder, just create one.
+2. Copy the downloaded ZIP archive to the "plugins"  folder in your HDoujin Downloader folder. If you don't have a plugins folder, just create one.
 3. Start HDoujin Downloader and open the preferences menu by selecting "Tools > Preferences" from the menu at the top of the window.
 3. In the "Cloudflare solvers" section, set the challenge solver to "FlareSolverr IUAM Challenge Solver". 
 
