@@ -10,7 +10,7 @@ Any VPN will work with HDoujin Downloader provided that it proxies traffic comin
 
 ## How to use a proxy
 
-HDoujin Downloader currently supports HTTP and HTTPS proxies, which can be configured under "Settings > Proxy".
+HDoujin Downloader currently supports HTTP and HTTPS proxies, which can be configured under _**Settings > Proxy**_.
 
 You can easily find free proxies by searching "proxy port" in your favorite search engine. If the proxy requires a username and password, you can enter these into HDoujin Downloader. Otherwise, leave these fields blank.
 
