@@ -2,7 +2,7 @@ HDoujin Downloader offers a lot of freedom when it comes to customizing folder a
 
 ## Folder formatting strings
 
-Your folder formatting string, found under `Settings > Save to > General`, defines the folder names used for storing the chapters/images you download. It is set to `%TITLE%` by default, which is replaced with the title of the manga.
+Your folder formatting string, found under "Settings > Save to > General", defines the folder names used for storing the chapters/images you download. It is set to `%TITLE%` by default, which is replaced with the title of the manga.
 
 <details>
 <summary>Show list of supported tokens</summary>
