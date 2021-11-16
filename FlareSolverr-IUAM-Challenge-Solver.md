@@ -12,6 +12,4 @@ FlareSolverr is not included by default, but it can be used as a plugin with HDo
 3. Start HDoujin Downloader and open the preferences menu by selecting "Tools > Preferences" from the menu at the top of the window.
 3. In the "Cloudflare solvers" section, set the challenge solver to "FlareSolverr IUAM Challenge Solver". 
 
-If the program was already running when you copied the ZIP archive to the "plugins" folder, you'll need to restart it for the plugin to take effect.
-
-That's it! HDoujin Downloader will start the FlareSolverr proxy server on port 8191 when it is needed.
+If HDoujin Downloader was already running when you copied the ZIP archive to the plugins folder, you'll need to restart it for the plugin to take effect.
