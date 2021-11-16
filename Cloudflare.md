@@ -2,7 +2,7 @@ Some websites use Cloudflare's ["I'm Under Attack Mode" (IUAM)](https://blog.clo
 
 Cloudflare issues challenges that are meant to be solved by a web browser in order to prove that it's not a bot. HDoujin Downloader has several solvers that attempt to generate solutions to these challenges, but when it fails to generate a valid solution, you may see one of the following error messages.
 
-| :warning:  Currently the most reliable solver is the [[FlareSolverr IUAM Challenge Solver]]. See the instructions [[here\|FlareSolverr IUAM Challenge Solver]] to download and enable the plugin. |
+| :warning:  The most reliable solver is the [[FlareSolverr IUAM Challenge Solver]]. See the instructions [[here\|FlareSolverr IUAM Challenge Solver]] to download and enable the plugin. |
 |-|
 
 ## Cloudflare (IUAM)
