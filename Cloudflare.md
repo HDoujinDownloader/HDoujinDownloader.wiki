@@ -1,4 +1,4 @@
-Some websites use Cloudflare's ["I'm Under Attack Mode" (IUAM)](https://blog.cloudflare.com/tag/iuam/) to protect themselves against bots and DDoS attacks. This mode can also interfere with HDoujin Downloader, but there are some workarounds available.
+Some websites use Cloudflare's [anti-bot features (IUAM)](https://blog.cloudflare.com/tag/iuam/) to protect themselves against bots and DDoS attacks. This mode can also interfere with HDoujin Downloader, but there are some workarounds available.
 
 Cloudflare issues challenges that are meant to be solved by a web browser in order to prove that it's not a bot. HDoujin Downloader has several solvers that attempt to generate solutions to these challenges, but when it fails to generate a valid solution, you may see one of the following error messages.
 
