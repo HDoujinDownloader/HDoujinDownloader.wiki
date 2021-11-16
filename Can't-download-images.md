@@ -2,7 +2,7 @@ If you try to start a download and it completes without downloading any images, 
 
 ## Make sure that the required libraries (.DLLs) are present
 
-Some support modules require functionality provided by external library files (.DLLs). For example, `MoonSharp.Interpreter.dll` is required for Lua modules to function. These libraries are present in the `lib\` folder inside of your HDoujin Downloader folder.
+Some support modules require functionality provided by external library files (.DLLs). For example, `MoonSharp.Interpreter.dll` is required for Lua modules to function. These libraries are present in the `lib` folder inside of your HDoujin Downloader folder.
 
 If you don't see this folder, download the latest .ZIP archive from the [Releases](https://github.com/HDoujinDownloader/HDoujin-Downloader/releases) page and extract it to a new folder. It's important to download the .ZIP archive instead of the standalone executable (.EXE) so that all program components are available.
 
