@@ -31,6 +31,6 @@ When galleries are first added to the queue, they will be in a "Queued" state. T
 HDoujin Downloader has a wide variety of features you can use to customize how your content is downloaded, organized, and tagged. Explore the settings or this wiki to find out more about what you can do!
 
 ***
-<sup>1</sup> Make sure to extract all of the files in the archive, not just the executable! In particular, HDoujin Downloader requires the DLLs in the `lib\` directory for full functionality.
+<sup>1</sup> Make sure to extract all of the files in the archive, not just the executable! In particular, HDoujin Downloader requires the DLLs in the `lib` directory for full functionality.
 
 <sup>2</sup> If nothing appears in the download queue, the support module for the site might be outdated. Please [report](https://doujindownloader.com/contact/) sites that aren't working so they can be fixed!
