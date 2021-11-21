@@ -31,7 +31,7 @@ Once you've found your `sessionid` cookie, you can copy it into HDoujin Download
 </p>
 </details>
 
-5. Click OK, and cookie will be added.
+5. Click OK, and the cookie will be added.
 
 Your session cookie will now be sent with all requests to nHentai, so you can now add your favorites list to the download queue.
 
