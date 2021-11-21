@@ -2,6 +2,7 @@
   * [[Getting Started]]
 * Downloads
   * [[Formatting Strings]]
+  * [[Module Repositories]]
 * [[VPNs and Proxies]]
   * [[Configuring Psiphon]]
 * Troubleshooting
