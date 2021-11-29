@@ -26,9 +26,7 @@ Once you've found your `sessionid` cookie, you can copy it into HDoujin Download
 
 <details>
 <summary>Show screenshot</summary>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/46956787/142756428-74da6b5f-04b9-4409-bc62-2c213667908f.png"/>
-</p>
+<img src="https://user-images.githubusercontent.com/46956787/142756428-74da6b5f-04b9-4409-bc62-2c213667908f.png"/>
 </details>
 
 5. Click OK, and the cookie will be added.
