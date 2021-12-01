@@ -9,13 +9,13 @@ Cloudflare issues challenges that are meant to be solved by a web browser in ord
 
 An anti-bot challenge was detected, but it couldn't be solved. This can usually be resolved by downloading and enabling the [[FlareSolverr plugin|FlareSolverr IUAM Challenge Solver]].
 
-If you continue getting the same error message, you may be getting a captcha challenge. See the instructions below for information on captcha challenges.
+If you continue getting the same error message, you may be getting a CAPTCHA challenge. See the instructions below for information on CAPTCHA challenges.
 
 ## Cloudflare (Captcha)
 
-A captcha challenge was detected, which cannot be solved automatically. The presence of this challenge indicates that your IP address may haven been flagged by Cloudflare. This is not an IP ban, you will need to solve a captcha in order to access the website.
+A CAPTCHA challenge was detected, which cannot be solved automatically. The presence of this challenge indicates that your IP address may haven been flagged by Cloudflare. This is not an IP ban, you will need to solve a CAPTCHA in order to access the website.
 
-Select the "Web Driver IUAM Challenge Solver" under _**Tools > Preferences > Cloudflare solvers**_ and uncheck "Headless". This will allow you to interact directly with the captcha and solve it manually.
+Select the "Web Driver IUAM Challenge Solver" under _**Tools > Preferences > Cloudflare solvers**_ and uncheck "Headless". This will allow you to interact directly with the CAPTCHA and solve it manually.
 
 Alternatively, you can try using a VPN or proxy to change your IP address. See [here](https://doujindownloader.com/faq-what-vpn-do-you-recommend/) for more information.
 
