@@ -14,7 +14,7 @@ HDoujin Downloader may fail to log in automatically if it is served a CAPTCHA on
 <img src="https://doujindownloader.com/wp-content/uploads/2017/01/faq_i_cant_log_in_to_exhentai_1.png"/>
 </details>
 
-3. Open up the e-hentai.org or exhentai.org folder from the list of domains. You will see several cookies listed. The ones that are relevant to your login session are `ipb_member_id`, `ipb_pass_hash`, and `ipb_session_id`.
+3. Open up the e-hentai.org or exhentai.org folder from the list of domains. You will see several cookies listed. The ones that are relevant to your login session are `ipb_member_id` and `ipb_pass_hash`.
 
 <details>
 <summary>Show screenshot</summary>
