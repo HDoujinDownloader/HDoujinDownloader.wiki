@@ -10,11 +10,9 @@ Instead of entering your login details, you can also login manually by providing
 How you access your cookies varies depending on the web browser you're using. For example, in Chrome, you can access them by clicking the lock on the left side of the address bar and selecting "Cookies".
 
 <details>
-<summary>Show screenshot</summary>
-<p align="center">
+  <summary>Show screenshot</summary>
   <img src="https://user-images.githubusercontent.com/46956787/142756188-a75a78ff-f1af-466c-a6d0-864192947003.png"/>
   <img src="https://user-images.githubusercontent.com/46956787/142756272-44ef5262-1234-45d3-802c-d921eb03948e.png" /> 
-</p>
 </details>
 
 Once you've found your `sessionid` cookie, you can copy it into HDoujin Downloader with the following steps:
@@ -25,8 +23,8 @@ Once you've found your `sessionid` cookie, you can copy it into HDoujin Download
 4. Put `nhentai.net` for the domain, and copy the cookie name and content from your web browser.
 
 <details>
-<summary>Show screenshot</summary>
-<img src="https://user-images.githubusercontent.com/46956787/142756428-74da6b5f-04b9-4409-bc62-2c213667908f.png"/>
+  <summary>Show screenshot</summary>
+  <img src="https://user-images.githubusercontent.com/46956787/142756428-74da6b5f-04b9-4409-bc62-2c213667908f.png"/>
 </details>
 
 5. Click OK, and the cookie will be added.
