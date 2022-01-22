@@ -5,10 +5,8 @@ The [Official Lua Repository](https://github.com/HDoujinDownloader/HDoujinDownlo
 A list of currently enabled repositories can be seen by selecting _**Tools > Module Browser**_ from the menu at the top of the program window. The order in which they are listed denotes their priority. If two repositories have a module for the same website, the repository listed first will take priority.
 
 <details>
-<summary>Show screenshot</summary>
-<p align="center">
+  <summary>Show screenshot</summary>
   <img src="https://user-images.githubusercontent.com/46956787/142753274-5af5af07-59fd-417c-8a6a-fb3181cd699b.png"/>
-</p>
 </details>
 
 | :bulb:  The [Official Lua Repository](https://github.com/HDoujinDownloader/HDoujinDownloader/tree/master/modules/lua) must be enabled for a vast majority of websites to work properly. If you don't see it listed under _**Tools > Module Browser**_, follow the instructions below to enable it. |
@@ -24,8 +22,6 @@ You can add your own module repositories to supplement the default repositories.
 4. Click OK, and the repository will be added at the bottom of the list and begin syncing.
 
 <details>
-<summary>Show screenshot</summary>
-<p align="center">
+  <summary>Show screenshot</summary>
   <img src="https://user-images.githubusercontent.com/46956787/142753429-a4a813d4-020d-40c4-a43d-e06d88bbe48b.png"/>
-</p>
 </details>
