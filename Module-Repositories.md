@@ -30,7 +30,7 @@ You can add your own module repositories to supplement the default repositories.
 
 Modules can be updated by syncing your repositories, downloading the latest updates and fixes. By default, repositories are synced automatically each time HDoujin Downloader is started. The synchronization process can still be initiated manually if necessary.
 
-To manually synchronize a repository, go to _**Tools > Module Browser**_ and select a repository. Then go to the "Options" tab, and click the "Sync Now" button.
+To manually synchronize a repository, go to _**Tools > Module Browser**_ and select a repository from the list on the left (e.g. "Official Lua Repository"). Then go to the "Options" tab, and click the "Sync Now" button.
 
 If synchronization fails, you can still update your modules manually as a last resort. Download the latest module updates [here](https://github.com/HDoujinDownloader/HDoujinDownloader/archive/refs/heads/master.zip), extract the archive, and copy the contents of the "modules" folder into the "modules" folder in your HDoujin Downloader folder.
 
