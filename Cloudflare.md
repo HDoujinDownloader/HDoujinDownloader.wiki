@@ -2,12 +2,12 @@ Some websites use Cloudflare's [anti-bot features (IUAM)](https://blog.cloudflar
 
 Cloudflare issues challenges that are meant to be solved by a web browser in order to prove that it's not a bot. HDoujin Downloader has several solvers that attempt to generate solutions to these challenges, but when it fails to generate a valid solution, you may see one of the following error messages.
 
-| :information_source:  The most reliable solver is the [[FlareSolverr IUAM Challenge Solver]]. See the instructions [[here\|FlareSolverr IUAM Challenge Solver]] to download and enable the plugin. |
+| :information_source:  The most reliable solver is the [[FlareSolverr IUAM Challenge Solver\|FlareSolverr Plugin]]. See the instructions [[here\|FlareSolverr Plugin]] to download and enable the plugin. |
 |-|
 
 ## Cloudflare (IUAM)
 
-An anti-bot challenge was detected, but it couldn't be solved. This can usually be resolved by downloading and enabling the [[FlareSolverr plugin|FlareSolverr IUAM Challenge Solver]].
+An anti-bot challenge was detected, but it couldn't be solved. This can usually be resolved by downloading and enabling the [[FlareSolverr plugin|FlareSolverr Plugin]].
 
 If you continue getting the same error message, you may be getting a CAPTCHA challenge. See the instructions below for information on CAPTCHA challenges.
 
