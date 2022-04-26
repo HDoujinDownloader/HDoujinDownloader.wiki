@@ -9,4 +9,4 @@
   * [[Can't add URLs]]
   * [[Can't download images]]
   * [[Cloudflare]]
-    * [[FlareSolverr Plugin]]
+    * [[FlareSolverr Plugin|FlareSolverr IUAM Challenge Solver]]
