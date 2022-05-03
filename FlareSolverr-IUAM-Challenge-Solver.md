@@ -22,3 +22,5 @@ If HDoujin Downloader was already running when you copied the ZIP archive to the
 To see if there is an updated version of the plugin available, go to [FlareSolverr/releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest). You can compare it to the FlareSolverr version inside of your `plugins` folder, which will look something like `flaresolverr-vX.X.X-windows-x64`, where `vX.X.X` is the version number.
 
 If there is a newer version available, simply follow the [steps above](#using-the-flaresolverr-plugin) to download the latest version of the plugin.
+
+If you have multiple FlareSolverr versions in your `plugins` folder, HDoujin Downloader will automatically detect and use the latest one.
