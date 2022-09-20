@@ -4,7 +4,7 @@ FlareSolverr is not included by default, but it can be used as a plugin with HDo
 
 ## Using the FlareSolverr plugin
 
-1. Download FlareSolverr from [here](https://github.com/FlareSolverr/FlareSolverr/releases/download/v2.2.6/flaresolverr-v2.2.6-windows-x64.zip), _or_ download the latest release from [FlareSolverr/releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest).
+1. Download FlareSolverr from [here](https://github.com/FlareSolverr/FlareSolverr/releases/download/v2.2.8/flaresolverr-v2.2.8-windows-x64.zip), _or_ download the latest release from [FlareSolverr/releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest).
 2. Copy the downloaded ZIP archive to the `plugins`  folder in your HDoujin Downloader folder. If you don't have a plugins folder, just create one.
 
 <details>
