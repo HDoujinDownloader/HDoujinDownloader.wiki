@@ -26,7 +26,7 @@ You can add your own module repositories to supplement the default repositories.
   <img src="https://user-images.githubusercontent.com/46956787/142753429-a4a813d4-020d-40c4-a43d-e06d88bbe48b.png"/>
 </details>
 
-## Updating modules
+## Updating your modules
 
 Modules can be updated by syncing your repositories, downloading the latest updates and fixes. By default, repositories are synced automatically each time HDoujin Downloader is started. The synchronization process can still be initiated manually if necessary.
 
