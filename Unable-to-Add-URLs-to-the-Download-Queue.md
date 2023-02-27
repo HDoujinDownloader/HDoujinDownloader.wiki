@@ -1,12 +1,12 @@
 If you try to add a URL to the download queue and it disappears without anything being added, HDoujin Downloader is probably having issues communicating with that particular website. Listed below are some common situations that can prevent URLs from being added properly.
 
-## Firewall/antivirus restrictions
+## Blocked by firewall or antivirus software
 
 Your firewall or antivirus software may be blocking HDoujin Downloader from accessing the internet. You can verify this problem by trying to check for updates by going to _**Help > Check for Updates**_: If it fails, there is a good chance that the program cannot access the internet.
 
 To solve this problem, add HDoujin Downloader to your antivirus software's exceptions list.
 
-## ISP restrictions
+## Blocked by ISP
 
 Some countries and ISPs block access to certain websites. If you normally need to use a proxy or VPN to access a given website in your web browser, you'll need to make sure that it's configured to work with HDoujin Downloader too. You can add proxy information under _**Settings > Proxy**_.
 
@@ -14,7 +14,7 @@ Note that all VPN software will tunnel traffic from all applications. Psiphon, f
 
 For more information on using VPNs, see [[VPNs and Proxies]].
 
-## Cloudflare
+## Blocked by Cloudflare
 
 Cloudflare provides anti-scraping services that can interfere with HDoujin Downloader. If you see an error message about getting "blocked by Cloudflare", it has prevented the program from accessing the site in question.
 
