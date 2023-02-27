@@ -7,6 +7,6 @@
   * [[Configuring Psiphon]]
 * Troubleshooting
   * [[Unable to Add URLs to the Queue]]
-  * [[Can't download images]]
+  * [[Unable to Download Images]]
   * [[Cloudflare]]
     * [[FlareSolverr Plugin|FlareSolverr IUAM Challenge Solver]]
