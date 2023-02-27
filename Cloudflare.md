@@ -17,5 +17,5 @@ A CAPTCHA challenge was detected, which cannot be solved automatically. The pres
 
 Select the "Web Driver IUAM Challenge Solver" under _**Tools > Preferences > Cloudflare solvers**_ and uncheck "Headless". This will allow you to interact directly with the CAPTCHA and solve it manually.
 
-Alternatively, you can try using a VPN or proxy to change your IP address. See [here](https://doujindownloader.com/faq-what-vpn-do-you-recommend/) for more information.
+Alternatively, you can try using a VPN or proxy to change your IP address. See [[VPNs and Proxies]] for more information.
 
