@@ -6,7 +6,7 @@
 * [[VPNs and Proxies]]
   * [[Configuring Psiphon]]
 * Troubleshooting
-  * [[Can't add URLs]]
+  * [[Unable to Add URLs to the Download Queue]]
   * [[Can't download images]]
   * [[Cloudflare]]
     * [[FlareSolverr Plugin|FlareSolverr IUAM Challenge Solver]]
