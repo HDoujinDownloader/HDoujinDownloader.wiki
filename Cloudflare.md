@@ -54,4 +54,4 @@ If HDoujin Downloader is unable to bypass the Cloudflare challenge automatically
 <img src="https://github.com/HDoujinDownloader/HDoujinDownloader/assets/46956787/5e58d377-b97d-4c94-aaad-9a7ba5ab3c75"/>
 </details>
 
-After that, you will be able to download from the site normally.
+After that, you will be able to download from the site normally. You may need to repeat this process when the clearance cookie expires.
