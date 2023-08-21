@@ -4,25 +4,12 @@ By default, HDoujin Downloader will attempt to find a mirror to download from if
 
 ## Adding login cookies manually
 
-HDoujin Downloader may fail to log in automatically if it is served a CAPTCHA on the login page. To get around this problem, you'll need to copy your session cookies into HDoujin Downloader manually.
+HDoujin Downloader may fail to log in automatically if it is served a CAPTCHA on the login page. To get around this problem, you'll need to copy your session cookies into HDoujin Downloader manually. See [here](https://github.com/HDoujinDownloader/HDoujinDownloader/wiki/Copying-cookies-into-HDoujin-Downloader) for detailed instructions explaining how to access your cookies and copy them into HDoujin Downloader.
 
 1. Log in to ExHentai in your web browser.
-2. Open your web browser's cookie manager. For example, in Google Chrome, this can be done by clicking the far left portion of the address bar, and clicking "Cookies".
+2. Open your web browser's cookie editor to view your login cookies.
+3. Copy the `ipb_member_id` and `ipb_pass_hash` cookies into HDoujin Downloader. Use `exhentai.org` as the domain, and copy the cookie name and value fields as they appear in your web browser.
 
-<details>
-<summary>Show screenshot</summary>
-<img src="https://doujindownloader.com/wp-content/uploads/2017/01/faq_i_cant_log_in_to_exhentai_1.png"/>
-</details>
-
-3. Open up the e-hentai.org or exhentai.org folder from the list of domains. You will see several cookies listed. The ones that are relevant to your login session are `ipb_member_id` and `ipb_pass_hash`.
-
-<details>
-<summary>Show screenshot</summary>
-<img src="https://i.imgur.com/sTikHBZ.png"/>
-</details>
-
-4. Copy these three cookies into HDoujin Downloader using HDoujin Downloader's cookie editor (instructions [here](https://doujindownloader.com/copy-cookies/)). Use `exhentai.org` or `e-hentai.org` as the domain, and copy-and-paste the "Name" and "Content" fields as shown in your browser for each cookie.
-
-You have the option of marking each cookie as "Persistent". If enabled, HDoujin Downloader will maintain the cookies between sessions so that this process will only need to be repeated when the cookies expire.
+You can check off "Remember cookie" to make HDoujin Downloader store the cookies between sessions. This process will only need to be repeated once the cookies expire.
 
 
