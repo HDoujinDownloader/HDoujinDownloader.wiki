@@ -17,7 +17,7 @@ If you need to update your FlareSolverr plugin, see the section below.
 
 If you don't already have the FlareSolverr plugin, or need to manually update to a newer version of the plugin, follow the instructions below.
 
-1. Download FlareSolverr from [here](https://github.com/FlareSolverr/FlareSolverr/releases/download/v3.2.2-hotfix/flaresolverr_windows_x64.zip), _or_ download the latest release from [FlareSolverr/releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest).
+1. Download FlareSolverr from [here](https://github.com/FlareSolverr/FlareSolverr/releases/download/v3.3.6/flaresolverr_windows_x64.zip), _or_ download the latest release from [FlareSolverr/releases](https://github.com/FlareSolverr/FlareSolverr/releases/latest).
 2. Copy the downloaded ZIP archive to the **plugins** folder inside of your HDoujin Downloader folder. If you don't have a plugins folder, create one.<sup>1</sup>
 
 <details>
