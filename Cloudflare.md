@@ -35,7 +35,7 @@ If HDoujin Downloader is unable to bypass the Cloudflare challenge automatically
 
 <details>
 <summary>Show screenshot</summary>
-<img src="https://github.com/HDoujinDownloader/HDoujinDownloader/assets/46956787/0160ef76-117e-42e7-8325-51396dd7e54e"/>
+<img src="https://github.com/HDoujinDownloader/HDoujinDownloader/assets/46956787/50a93966-3785-49c5-a2ee-3eebaf44f5de"/>
 </details>
 
 2. Press F12 to open Developer Tools, and refresh the page.
