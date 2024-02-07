@@ -5,15 +5,9 @@ HDoujin Downloader needs to be able to access your nHentai account in order to d
 
 ## Logging in manually
 
-Instead of entering your login details, you can also login manually by providing the `sessionid` cookie from your web browser.
+Instead of entering your login details, you can also login manually by providing the `sessionid` cookie from your web browser. 
 
-How you access your cookies varies depending on the web browser you're using. For example, in Chrome, you can access them by clicking the lock on the left side of the address bar and selecting "Cookies".
-
-<details>
-  <summary>Show screenshot</summary>
-  <img src="https://user-images.githubusercontent.com/46956787/142756188-a75a78ff-f1af-466c-a6d0-864192947003.png"/>
-  <img src="https://user-images.githubusercontent.com/46956787/142756272-44ef5262-1234-45d3-802c-d921eb03948e.png" /> 
-</details>
+Accessing your cookies varies depending on the web browser you're using. You can find instructions explaining how to copy cookies from your web browser [here](https://github.com/HDoujinDownloader/HDoujinDownloader/wiki/Copying-cookies-into-HDoujin-Downloader).
 
 Once you've found your `sessionid` cookie, you can copy it into HDoujin Downloader with the following steps:
 
