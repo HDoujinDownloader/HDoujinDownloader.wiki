@@ -9,6 +9,7 @@ Your folder formatting string, found under _**Settings > Save to > General**_, d
 
 |Token|Description|Example 
 |-|-|-
+|`%ALT_TITLE%`|Alternative title of the work|My Little Sister Can't Be This Cute
 |`%ARTIST%`|The artist of the work|Tsukasa Fushimi
 |`%AUTHOR%`|The author of the work|Tsukasa Fushimi
 |`%CHAPTERS%`|The total number of chapters|26
@@ -24,12 +25,13 @@ Your folder formatting string, found under _**Settings > Save to > General**_, d
 |`%SCANLATOR%`|The name of the group that provided the scans|Baka Scans
 |`%SERIES%`|The series that the work is a part of|Oreimo
 |`%STATUS%`|The publishing status of the work (ongoing or completed)|Completed
-|`%TAGS%`|The work's comma-delimited list of tags|Comedy, Harem, Romance
 |`%TAGSORT%`|When tag sorting is enabled, the folder hierarchy the work falls under|\comedy\romance\
+|`%TAGS%`|The work's comma-delimited list of tags|Comedy, Harem, Romance
 |`%TIMESTAMP%`|An ISO 8601 timestamp corresponding to the current time (can be customized by providing an argument)|20200802T071230Z
 |`%TITLE%`|The title of the work (`%MTITLE%` is an alias for this token)|Oreimo
 |`%TRANSLATOR%`|The name of the group that translated the work|Baka Translations
 |`%TYPE%`|The type of work (e.g. manga, doujinshi, game CG, etc.)|Manga
+|`%UPLOADER%`|The name of the gallery uploader|
 |`%VOLUMES%`|The total number of volumes|14
 |`%WEB%`|The name of the website the work was downloaded from|Pixiv
 </details>
@@ -73,6 +75,14 @@ A value is considered true if it is not null and not "unknown", and is considere
 </details>
 
 Note that "if A, A, otherwise B" can be expressed with ["or" tokens](#or-token). For example, `%IF(%ARTIST%,%ARTIST%,%AUTHOR%)%` is equivalent to `%ARTIST||AUTHOR%`.
+
+### Regex/replacement tokens
+
+The `%REGEX%` token allows you to perform a regex search on a given value. For example, `%REGEX(hello world,^[^\s]+)%` returns the value `hello`. A third argument can be provided to specify a capture group name or index.
+
+The `%REPLACE%` token can be used to replace substrings. For example, `%REPLACE(hello world,hello,goodbye)%` returns the value `goodbye world`.
+
+Arguments can be enclosed in quotes if necessary. For example, `%REPLACE(hello world,hello,goodbye)%` is equivalent to `%REPLACE("hello world","hello","goodbye")%`.
 
 ## Tips
 
