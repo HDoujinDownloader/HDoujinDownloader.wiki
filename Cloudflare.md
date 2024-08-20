@@ -35,7 +35,9 @@ If HDoujin Downloader is unable to bypass the Cloudflare challenge automatically
 
 <details>
 <summary>Show screenshot</summary>
+<p align="center">
 <img src="https://github.com/HDoujinDownloader/HDoujinDownloader/assets/46956787/50a93966-3785-49c5-a2ee-3eebaf44f5de"/>
+</p>
 </details>
 
 2. Press F12 to open Developer Tools, and refresh the page.
@@ -43,15 +45,19 @@ If HDoujin Downloader is unable to bypass the Cloudflare challenge automatically
 
 <details>
 <summary>Show screenshot</summary>
+<p align="center">
 <img src="https://github.com/HDoujinDownloader/HDoujinDownloader/assets/46956787/04c14267-ba2d-40a0-b5c5-fabf615daa76"/>
+</p>
 </details>
 
 4. Copy the user agent string and clearance cookie into HDoujin Downloader.
 
 <details>
 <summary>Show screenshot</summary>
+<p align="center">
 <img src="https://github.com/HDoujinDownloader/HDoujinDownloader/assets/46956787/5101ce50-60ae-4181-8367-532d373b46dd"/>
 <img src="https://github.com/HDoujinDownloader/HDoujinDownloader/assets/46956787/5e58d377-b97d-4c94-aaad-9a7ba5ab3c75"/>
+</p>
 </details>
 
 After that, you will be able to download from the site normally. You may need to repeat this process when the clearance cookie expires.
