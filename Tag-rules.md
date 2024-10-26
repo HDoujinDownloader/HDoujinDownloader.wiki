@@ -1,6 +1,8 @@
 You can specify [LANraragi-style](https://sugoi.gitbook.io/lanraragi/advanced-usage/tag-rules) tag rules for remapping or removing tags.
 
-Tag rules can be specified under _**Tools > General settings > Advanced settings**_, "Metadata.General.TagRules". Tag rules must be written with one rule per line.
+Tag rules can be specified under _**Tools > General settings > Advanced settings**_, "Metadata.General.TagRules". 
+
+Tag rules must be written with one rule per line.
 
 ## Syntax
 
