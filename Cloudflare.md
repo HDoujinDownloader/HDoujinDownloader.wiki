@@ -1,8 +1,8 @@
 Some websites use Cloudflare's [anti-bot features (IUAM)](https://blog.cloudflare.com/tag/iuam/) to protect themselves against bots and DDoS attacks. This mode can also interfere with HDoujin Downloader, but there are some workarounds available.
 
-Cloudflare issues challenges that are meant to be solved by a web browser in order to prove that it's not a bot. HDoujin Downloader has several solvers that attempt to generate solutions to these challenges, but when it fails to generate a valid solution, you may see one of the following error messages.
+Cloudflare issues challenges that are meant to be solved by a web browser to prove that it's not a bot. You'll see a message that says something like "checking your browser" or that the website "needs to review the security of your connection". HDoujin Downloader has several solvers that attempt to generate solutions to these challenges, but when it fails to generate a valid solution, you may see one of the following error messages.
 
-| :information_source:  The most reliable challenge solver is [[FlareSolverr\|FlareSolverr IUAM Challenge Solver]]. See the instructions [[here\|FlareSolverr IUAM Challenge Solver]] to download and enable the plugin. |
+| ℹ️ The most reliable method is [using the built-in web browser](#using-the-built-in-web-browser) to bypass the challenge manually. |
 |-|
 
 ## Cloudflare-related error messages
@@ -23,11 +23,26 @@ You can also solve the captcha in your web browser and copy your Cloudflare cook
 
 ## Bypassing Cloudflare automatically
 
+| ⚠️ The [[FlareSolverr plugin\|FlareSolverr IUAM Challenge Solver]] is currently unreliable. It is recommended to use [the built-in web browser](#using-the-built-in-web-browser) to bypass the challenge manually. |
+|-|
+
 HDoujin Downloader can bypass Cloudflare challenges automatically using the [[FlareSolverr plugin\|FlareSolverr IUAM Challenge Solver]], which is included by default. 
 
 If the FlareSolverr plugin is missing or outdated, see the instructions [[here\|FlareSolverr IUAM Challenge Solver]] to download and enable the plugin.
 
 ## Bypassing Cloudflare manually
+
+If HDoujin Downloader is unable to bypass the Cloudflare challenge automatically, you can use a web browser to solve the challenge instead. Using the built-in web browser is the easiest and recommended method.
+
+### Using the built-in web browser
+
+Open the built-in web browser by going to _**Tools > Web Browser**_ from the menu at the top of the program window. Use the browser to navigate to the affected website, and wait for the Cloudflare challenge to finish.
+
+After the challenge passes, you can close the browser window and resume downloading normally.
+
+### Using an external web browser
+
+you can solve the challenge in your web browser and copy the solution details to HDoujin Downloader. You need to copy the user agent of your web browser, as well as the `cf_clearance` cookie.
 
 If HDoujin Downloader is unable to bypass the Cloudflare challenge automatically, you can solve the challenge in your web browser and copy the solution details to HDoujin Downloader. You need to copy the user agent of your web browser, as well as the `cf_clearance` cookie.
 
