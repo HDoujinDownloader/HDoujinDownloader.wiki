@@ -1,5 +1,8 @@
 [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) is a proxy server for bypassing Cloudflare's [anti-bot challenges (IUAM)](https://blog.cloudflare.com/tag/iuam/). HDoujin Downloader is able to use FlareSolverr to access websites that have enabled Cloudflare's anti-bot features.
 
+| ⚠️ The FlareSolverr plugin is currently unreliable. It is recommended to use [[the built-in web browser\|Cloudflare#using-the-built-in-web-browser]] to bypass the challenge manually. |
+|-
+
 ## Using the FlareSolverr plugin
 
 FlareSolverr is included by default with newer versions of HDoujin Downloader.
