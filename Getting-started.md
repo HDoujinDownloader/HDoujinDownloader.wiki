@@ -1,4 +1,4 @@
-HDoujin Downloader is an download manager that specializes in doujinshi and manga websites, as well as image boards and galleries. The following instructions will help you get started with the program.
+HDoujin Downloader is a general-purpose doujinshi and image gallery downloader. The following instructions will help you get started with the program.
 
 ## 1. Download HDoujin Downloader
 
@@ -14,7 +14,7 @@ When the files are done being extracted, run `HDoujin Downloader.exe` to start t
 
 ## 2. Add URLs to the download queue
 
-Head to your favorite doujinshi or manga website, find something you want to download, and copy the URL. Go back to HDoujin Downloader, paste the URL into the textbox at the top of the window, and click the "Add" button. The gallery will then appear in the download queue<sup>2</sup>.
+Head to your favorite website, find something you want to download, and copy the URL. Go back to HDoujin Downloader, paste the URL into the textbox at the top of the window, and click the "Add" button. The gallery will then appear in the download queue<sup>2</sup>.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/46956787/116804887-c71e1b00-aadf-11eb-879c-91d2b8898678.gif" width="600px" />
