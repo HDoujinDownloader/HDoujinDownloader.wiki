@@ -1,8 +1,8 @@
-HDoujin Downloader offers a lot of freedom when it comes to customizing folder and file names. This is done through the use of "formatting strings", which are strings made up of tokens that are replaced with values from the manga metadata. For example, the `%TITLE%` token would be replaced with the title of the manga.
+HDoujin Downloader offers a lot of freedom when it comes to customizing folder and file names. This is done through the use of "formatting strings", which are strings made up of tokens that are replaced with values from the gallery metadata. For example, the `%TITLE%` token would be replaced with the title of the gallery.
 
 ## Folder formatting strings
 
-Your folder formatting string, found under _**Settings > Save to > General**_, defines the folder names used for storing the chapters/images you download. It is set to `%TITLE%` by default, which is replaced with the title of the manga.
+Your folder formatting string, found under _**Settings > Save to > General**_, defines the folder names used for storing the chapters/images you download. It is set to `%TITLE%` by default, which is replaced with the title of the gallery.
 
 <details>
 <summary>Show list of supported tokens</summary>
@@ -30,7 +30,7 @@ Your folder formatting string, found under _**Settings > Save to > General**_, d
 |`%TIMESTAMP%`|An ISO 8601 timestamp corresponding to the current time (can be customized by providing an argument)|20200802T071230Z
 |`%TITLE%`|The title of the work (`%MTITLE%` is an alias for this token)|Oreimo
 |`%TRANSLATOR%`|The name of the group that translated the work|Baka Translations
-|`%TYPE%`|The type of work (e.g. manga, doujinshi, game CG, etc.)|Manga
+|`%TYPE%`|The type of work (e.g. Image set, doujinshi, game CG, etc.)|Doujinshi
 |`%UPLOADER%`|The name of the gallery uploader|
 |`%VOLUMES%`|The total number of volumes|14
 |`%WEB%`|The name of the website the work was downloaded from|Pixiv
